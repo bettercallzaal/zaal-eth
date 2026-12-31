@@ -1,5 +1,7 @@
 # First 30 days (12 Nov to 11 Dec 2026)
 
+> Out of date since 31 Dec 2026. The plan now is [two-accounts.md](two-accounts.md): Zoroastrian posts go on @bettercallzaal.
+
 A slot a day. Each slot names the pillar and the footage to cut from. Swap days freely, keep the mix.
 
 ## Week 1: fix the account, start the daily
