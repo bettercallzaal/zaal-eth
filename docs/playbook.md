@@ -37,7 +37,7 @@ No date is promised. What moves it:
 
 | Pillar | Format |
 |---|---|
-| Zoroastrian | talking-head teaching, 45 to 90 s, one idea each. Carousel: "5 things about Zoroastrianism" |
+| Zoroastrian (on @bettercallzaal) | talking-head teaching, 45 to 90 s, one idea each. Carousel: "5 things about Zoroastrianism" |
 | Building in public | screen recording with Zaal's voice, 30 s, "what shipped today" |
 | Music battles | 7 to 15 s battle moment, artist tagged, Collab post with the artist |
 | YapZ | best 30 s of the episode, both hosts tagged |
